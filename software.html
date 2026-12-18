@@ -1,21 +1,84 @@
 <!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Software | Dong Lab</title><link rel="stylesheet" href="style.css">
-</head><body>
-<header><a class="brand" href="index.html">Dong Lab</a><nav><a href="index.html">Home</a><a href="research.html">Research</a><a href="xiao-dong-phd.html">PI</a><a href="lab-members-0.html">Lab Members</a><a href="alumni-staff.html">Alumni</a><a href="publications.html">Publications</a><a href="software.html" aria-current="page">Software</a><a href="index.html#join">Join us</a></nav></header>
-<main>
-<h1>Software</h1><div class="copy tools"><div><aside><h2>Software developed:</h2><div><div><a href="https://www.somamutdb.org/SomaMutDB/"><strong>SomaMutDB</strong></a><strong>: </strong>A database of somatic mutations in normal human tissues. <br/>Sun S et al., Nucleic Acids Res 2022; Shea A et al., Nucleic Acids Res 2026.</div>
-<div> </div>
-<div><a href="http://hcata-xiaodonglab.org:3304/#/home"><strong>HCATA</strong></a><strong>: </strong>Human Cell Aging Transcriptome Atlas. <br/>Bartz J et al., Commun Biol 2025.</div>
-<div> </div>
-<p><a href="https://github.com/biosinodx/SCCNV"><strong>SCCNV</strong></a><strong>:</strong> A software tool for identifying copy number variation from single-cell whole genome sequencing. <br/>Dong X <em>et al., Frontiers in Genetics </em>2020.</p>
-<p><a href="https://github.com/biosinodx/SCcaller"><strong>SCcaller</strong></a><strong>:</strong> Identify single nucleotide variations from single cell sequencing data. <br/>Dong X <em>et al., Nature Methods</em> 2017. </p>
-<p><a href="https://github.com/bioinfolz/cisASE"><strong>cisASE</strong></a><strong>:</strong> A likelihood-based method for detecting putative cis-regulated allele-specific expression in RNA sequencing data. Liu Z, <em>et al., Bioinformatics</em> 2016. </p>
-<p><strong>3DGD:</strong> A database of genome 3D structure. <br/>Li C, <em>et al., Bioinformatics</em> 2014. http://3dgd.biosino.org (Website no longer available) </p>
-</div>
-</aside></div>
-</div>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Software | Dong Lab</title>
+<link rel="stylesheet" href="assets/style.css"></head>
+<body><header><a class="brand" href="index.html">Dong Lab</a>
+<nav aria-label="Main"><a href="index.html">Home</a><a href="research.html">Research</a><a href="people.html">People</a><a href="publications.html">Publications</a><a href="software.html" aria-current="page">Software</a><a href="join-us.html">Join Us</a></nav></header>
+<main aria-label="Software"><h3>Databases</h3>
+
+<h4>SomaMutDB 2.0</h4>
+
+<p>Explore somatic mutations in normal human tissues and their predicted effects on gene function.</p>
+
+<p><a href="https://somamutdb.org/SomaMutDB/">Database</a> · <a href="publications.html#paper-10-1093-nar-gkaf1297"><em>Nucleic Acids Res</em> 2026</a> · <a href="publications.html#paper-10-1093-nar-gkab914"><em>Nucleic Acids Res</em> 2022</a></p>
+
+<h4>HCATA</h4>
+
+<p>The Human Cell Aging Transcriptome Atlas shows how gene expression changes with age across human tissues and cell types.</p>
+
+<p><a href="http://hcata-xiaodonglab.org:3304/#/home">Database</a> · <a href="publications.html#paper-10-1038-s42003-025-08845-8"><em>Commun Biol</em> 2025</a></p>
+
+<h4>MCAREDB</h4>
+
+<p>The Mouse Cardiac Regeneration Database maps gene expression in individual cells during heart regeneration in neonatal mice.</p>
+
+<p><a href="https://mcaredb.org:3305/">Database</a> · <a href="https://github.com/XiaoDongLab/Mouse-CArdiac-REgeneration-DataBase">GitHub</a> · <a href="publications.html#paper-10-1038-s41598-026-74259-z"><em>Sci Rep</em> 2026</a></p>
+
+<h3>Software</h3>
+
+<h4>SCcaller Tools</h4>
+
+<section class="subtool">
+  <h5>SCcaller</h5>
+  
+  <p>Calls single-nucleotide variants and short indels from aligned single-cell sequencing reads (BAM) and reports the variants in a VCF file.</p>
+  
+  <p><a href="https://github.com/biosinodx/SCcaller">GitHub</a> · <a href="publications.html#paper-10-1038-nmeth-4227"><em>Nat Methods</em> 2017</a></p>
+  
+  <h5>SCcaller-pipeline</h5>
+  
+  <p>Runs quality control, alignment and SCcaller on raw FASTQ data from single cells and matched bulk DNA to estimate somatic mutation burden per cell.</p>
+  
+  <p><a href="https://github.com/XiaoDongLab/SCcaller-pipeline">GitHub</a> · <a href="publications.html#paper-10-1038-s41596-023-00914-8"><em>Nat Protoc</em> 2024</a></p>
+</section>
+
+<h4>SenFinder Models</h4>
+
+<section class="subtool">
+  <h5>SenFinder</h5>
+  
+  <p>Uses a 20-gene expression signature to predict cellular senescence in bulk RNA-seq data from cultured human cells.</p>
+  
+  <p><a href="https://github.com/XiaoDongLab/SenFinder">GitHub</a> · <a href="publications.html#paper-10-1007-s11357-024-01485-6"><em>Geroscience</em> 2025</a></p>
+  
+  <h5>SenFinder-Primate</h5>
+  
+  <p>Scores bulk RNA-seq samples from seven primate species for a gene expression signature of replicative senescence in fibroblasts.</p>
+  
+  <p><a href="https://github.com/XiaoDongLab/SenFinder-Primate">GitHub</a></p>
+</section>
+
+<h4>STEVE</h4>
+
+<p>Evaluates the accuracy and reliability of cell type annotations in single-cell RNA-seq data.</p>
+
+<p><a href="https://github.com/XiaoDongLab/STEVE">GitHub</a> · <a href="publications.html#paper-10-64898-2026-03-10-710898"><em>bioRxiv</em> 2026</a></p>
+
+<h4>SCCNV</h4>
+
+<p>Identifies copy number variations in single-cell whole-genome sequencing data.</p>
+
+<p><a href="https://github.com/biosinodx/SCCNV">GitHub</a> · <a href="publications.html#paper-10-3389-fgene-2020-505441"><em>Front Genet</em> 2020</a></p>
+
+<h4>cisASE</h4>
+
+<p>Detects allele-specific expression patterns that may result from cis-regulation in RNA-seq data.</p>
+
+<p><a href="https://github.com/bioinfolz/cisASE">GitHub</a> · <a href="publications.html#paper-10-1093-bioinformatics-btw416"><em>Bioinformatics</em> 2016</a></p>
 </main>
-<footer><span>Dong Lab · University of Minnesota</span><a href="mailto:dong0265@umn.edu">dong0265@umn.edu</a><a href="https://github.com/XiaoDongLab">GitHub ↗</a></footer>
+<footer><p><strong>Dong Lab</strong> · University of Minnesota Twin Cities</p>
+
+<p><a href="join-us.html#contact">Contact</a> · <a href="https://github.com/XiaoDongLab">GitHub</a> · <a href="https://med.umn.edu/bio/xiao-dong">UMN Faculty Profile</a></p>
+</footer>
 </body></html>
