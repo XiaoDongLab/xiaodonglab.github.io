@@ -23,7 +23,7 @@ h2{font-size:22px;font-weight:600;color:#7a0019;line-height:1.4;margin:42px 0 0;
 .person{display:grid;grid-template-columns:155px minmax(0,1fr);gap:32px;padding:32px 0}
 .person+.person,.year+.year,.alum{border-top:1px solid #dedddd}
 .person>div:only-child{grid-column:1/-1}
-.person img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 20%}
+.person img,.goldy-frame{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 20%}
 .person h3{font-size:20px;font-weight:700;margin:0 0 4px;color:#272329}
 .role{font-weight:600}
 .person p{margin:12px 0}
@@ -61,7 +61,7 @@ footer p:last-child a{white-space:nowrap}
 a:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid #7a0019;outline-offset:3px}
 #contact{scroll-margin-top:40px}
 @media(max-width:700px){
-.person{display:block}.person img{float:left;width:82px;margin:0 16px 10px 0}.person p{clear:both;padding-top:8px}
+.person{display:block}.person img,.goldy-frame{float:left;width:82px;margin:0 16px 10px 0}.person p{clear:both;padding-top:8px}
 .year:not([hidden]){display:block}.alum.head{display:none}
 .alum.head+.alum{border-top:0}
 .alum b{overflow-wrap:normal}
@@ -129,3 +129,7 @@ main[aria-label=Home]>p img{display:block;width:100%;height:auto;aspect-ratio:40
 .abstract-text p,.person .abstract-text p{margin:0;padding:0}
 .abstract-text p+p,.person .abstract-text p+p{margin-top:10px}
 .person .abstract-text{font-size:14px}
+
+/* Show only the 99 x 123.75 portrait within the 241 x 368 U Card sample. */
+.goldy-frame{display:block;position:relative;overflow:hidden;align-self:start}
+.person .goldy-frame img{position:absolute;left:-74.74747%;top:-28.28283%;width:243.43434%;height:auto;aspect-ratio:auto;max-width:none;margin:0;float:none}
